@@ -216,3 +216,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Binaural beats project outputs
+*.wav
+*.mp3
+*.aiff
+*.flac
+
+# Plot outputs
+*.png
+*.jpg
+*.pdf
+
+# Jupyter checkpoints (GitHub template may already have this)
+.ipynb_checkpoints/
+
+# sounddevice / portaudio local configs
+*.cfg
+
+# DaVinci Resolve project files if any end up here
+*.drp
