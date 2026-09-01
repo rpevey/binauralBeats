@@ -8,9 +8,9 @@ A YouTube video explaining the code and the wider project that it's a part of ca
 
 ## Overview
 
-Binaural beats are an auditory illusion created when two pure sine tones of slightly different frequencies are presented separately to each ear through headphones. The brain perceives a third "beat" tone at the difference frequency — a tone that exists only as a neural computation, not in the physical audio signal. This project provides a real-time interactive binaural beats player, a command line audio file generator, and a suite of static and live visualizations for educational and creative use.
+Binaural beats are an auditory illusion created when two pure sine tones of slightly different frequencies are presented separately to each ear through headphones. The brain perceives a third "beat" tone at the difference frequency, a tone that exists only as a neural computation, not in the physical audio signal. This project provides a real-time interactive binaural beats player, a command line audio file generator, and a suite of static and live visualizations for educational and creative use.
 
-This codebase is part of a broader neuroscience communication project exploring the science of binaural beats, auditory perception, and brainwave entrainment.
+This project is part of a broader neuroscience communication project exploring the science of binaural beats, auditory perception, and brainwave entrainment (or lack thereof).
 
 ---
 
@@ -22,8 +22,7 @@ binauralBeats/
 ├── binauralCore.py       # Offline stereo audio generation engine
 ├── binauralCLI.py        # Command line interface for WAV file generation and static plots
 ├── binauralViz.py        # Static visualization functions (waveform, FFT, spectrogram)
-└── notebooks/
-    └── binauralBeats.ipynb   # Usage examples and scratch pad
+└── binauralBeats.ipynb   # Usage examples and scratch pad
 ```
 
 ---
@@ -105,8 +104,8 @@ python binauralPlay.py --preset delta --viz both-sim
 | R / V | Carrier frequency coarse step (+10 / -10 Hz) |
 | I / , | Offset frequency fine step (+0.1 / -0.1 Hz) |
 | U / M | Offset frequency coarse step (+1.0 / -1.0 Hz) |
-| B | Cycle beat overlay: off → wave → envelope |
-| N | Cycle noise background: none → white → pink → brown |
+| B | Cycle beat overlay: off, wave, envelope |
+| N | Cycle noise background: none, white, pink, brown |
 | 1–8 | Load preset |
 | H | Show help |
 | Q | Quit |
@@ -154,7 +153,7 @@ plot_spectrogram(audio, max_hz=1200, out_png="spectrogram.png")
 
 ## Notes
 
-- **Headphones required** — binaural beats only work when each ear receives a separate tone. Speakers will not produce the effect.
+- **Headphones required:** binaural beats only work when each ear receives a separate tone. Speakers will not produce the effect.
 - **Carrier range:** 10–1200 Hz
 - **Offset range:** 0.5–40 Hz
 - **Output level:** -3 dBFS peak by default
@@ -164,8 +163,8 @@ plot_spectrogram(audio, max_hz=1200, out_png="spectrogram.png")
 
 ## License
 
-Apache 2.0 — see [LICENSE](LICENSE) for details.
+Apache 2.0, see [LICENSE](LICENSE) for details.
 
 ## Author
 
-Ryan Pevey — https://github.com/rpevey
+Ryan Pevey, https://github.com/rpevey
